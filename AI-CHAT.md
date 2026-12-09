@@ -21,7 +21,7 @@ Menghasilkan pemisahan tiket terpisah yang ditautkan ke insiden induk, prioritas
 ---
 
 ## Sesi 2 — Tabel Triage 3 Tiket, Urutan/Delegasi, Hipotesis, Pemulihan Bersyarat, dan Respons Pengguna (Kasus 2)
-- **Nama Alat**: Gemini
+- **Nama Alat**: Claude Sonnet 5.5
 - **Bagian yang Dibantu**: Penambahan `IT-01` pada tabel triage (3 tiket), urutan penanganan dan delegasi, dua hipotesis berurutan beserta empat langkah pemeriksaan, opsi pemulihan bersyarat dan pemisahan pemulihan PC vs. portal, serta draf respons pengguna (69 kata) berdasarkan R01–R08 dan bukti N01–N05[cite: 7, 8, 9, 10, 11, 12, 13].
 
 ### Ringkasan Prompt
