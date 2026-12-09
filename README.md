@@ -1,5 +1,7 @@
 # Technical-Support-Assesment
 
+### Case 1 
+
 ### Respons Relevan
 1. Triage Tiket
 APP-01 (Koordinator Unit A — 09:02 WIB)
@@ -63,5 +65,5 @@ Tindakan Aman & Ritme Follow-up: Intern mendokumentasikan tiket/bukti, mengirim 
 
 Syarat Pulih: GET /api/work-items stabil HTTP 200 di kantor & remote, pool tidak saturasi (waiters normal), nihil DB_POOL_ACQUIRE_TIMEOUT, dan proses bisnis terkonfirmasi normal oleh PIC klien (/healthz 200 saja tidak cukup, R08).
 
-3. Draft Update Klien (73 kata — Jangan Dikirim Sungguhan)
+3. Draft Update Klien
 Yth. Bapak/Ibu, kami mengonfirmasi bahwa halaman daftar pekerjaan di Portal Operasional saat ini mengalami gangguan dan menampilkan pesan Service Unavailable, sehingga proses kerja pengguna terhambat. Kami telah mencatat laporan Anda, mengumpulkan bukti awal, dan mengeskalasikan insiden ini kepada Lead Support serta tim aplikasi untuk diinvestigasi. Perkiraan waktu pemulihan belum dapat kami pastikan karena investigasi masih berjalan. Kami akan menyampaikan pembaruan berikutnya paling lambat 15 menit dari pesan ini. Terima kasih atas kesabaran Anda.
